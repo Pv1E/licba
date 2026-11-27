@@ -1,0 +1,57 @@
+{
+  "version": 1,
+  "actualizado": "2026-11-27",
+  "nota": "Datos que la app LicBA lee de internet para no tener que sacar una version nueva cuando cambian. Cada dato lleva su fuente y la fecha en que se consulto.",
+  "precios": {
+    "bui": { "valor": 42230, "texto": "Boleta del tramite (BUI): sacar, renovar o sumar clases", "fuente": "buenosaires.gob.ar", "consultado": "2026-11-25" },
+    "cenat": { "valor": 10150, "texto": "Certificado de antecedentes de transito (CENAT)", "fuente": "buenosaires.gob.ar", "consultado": "2026-11-25" },
+    "duplicado": { "valor": 23460, "texto": "Duplicado (robo, perdida o cambio de domicilio)", "fuente": "buenosaires.gob.ar", "consultado": "2026-11-25" },
+    "antecedentes_5_dias": { "valor": 1000, "fuente": "argentina.gob.ar (Reincidencia)", "consultado": "2026-11-26" },
+    "antecedentes_24_horas": { "valor": 2400, "fuente": "argentina.gob.ar (Reincidencia)", "consultado": "2026-11-26" },
+    "antecedentes_6_horas": { "valor": 4800, "fuente": "argentina.gob.ar (Reincidencia)", "consultado": "2026-11-26" },
+    "antecedentes_1_hora": { "valor": 8500, "nota": "Figura en la pagina oficial, pero puede no aparecer al hacer el tramite", "fuente": "argentina.gob.ar (Reincidencia)", "consultado": "2026-11-26" },
+    "pista_turno_auto": { "valor": 1770, "texto": "Turno de 45 minutos en la pista de aprendizaje (auto particular)", "fuente": "buenosaires.gob.ar (Saca tu turno para auto)", "consultado": "2026-11-27" }
+  },
+  "plazos_dias": {
+    "bui_pagar_horas": 48,
+    "bui_paga_vale": 180,
+    "cenat_paga_vale": 60,
+    "cenat_pagar_desde_emision": 7,
+    "charla_vale": 365,
+    "curso_vale": 365,
+    "antecedentes_vale": 30,
+    "recibo_jubilacion_vale": 90,
+    "certificado_medico_vale": 90,
+    "certificado_psicologico_vale": 60,
+    "certificado_auditivo_vale": 365,
+    "certificado_pobreza_vale": 180,
+    "tramite_terminar": 180,
+    "tolerancia_turno_minutos": 30,
+    "pista_cancelar_horas": 72
+  },
+  "teorico": { "preguntas": 40, "aprobar": 34, "minutos": 45, "intentos": 3, "dias_habiles_entre_intentos": 5 },
+  "enlaces": {
+    "renovacion_iniciar": "https://tramitesdigitales.buenosaires.gob.ar/formulario/formularioTemplate/renovacionlicenciadeconducir",
+    "otorgamiento_iniciar": "https://tramitesdigitales.buenosaires.gob.ar/formulario/formularioTemplate/otorgamientolicenciadeconducir",
+    "charla": "https://licenciascharlavirtual.buenosaires.gob.ar/charla",
+    "cenat_boleta": "https://boletadepago.seguridadvial.gob.ar/",
+    "infracciones_caba": "https://buenosaires.gob.ar/licenciasdeconducir/consulta-de-infracciones/index.php",
+    "antecedentes": "https://www.argentina.gob.ar/justicia/reincidencia",
+    "antecedentes_verificar": "https://www.dnrec.jus.gov.ar/ConsultaCAP/Consulta.aspx",
+    "escuelas": "https://www.buenosaires.gob.ar/licenciasdeconducir/cursosdecapacitacion/academias-autorizadas",
+    "manual_cuatro_ruedas": "https://static.buenosaires.gob.ar/sites/default/files/2024-11/MANUAL_Vehiculo_4Ruedas_2023%20SA.pdf",
+    "manual_moto": "https://static.buenosaires.gob.ar/sites/default/files/2024-11/MANUAL%20MOTO%202023%20SA.pdf",
+    "manual_practico_auto": "https://static.buenosaires.gob.ar/sites/default/files/2026-03/MANUALde%20Conducci%C3%B3n%20Pr%C3%A1ctica%20Auto%202023.pdf",
+    "pista_turnos": "https://buenosaires.gob.ar/infraestructura/movilidad/saca-tu-turno-para-auto",
+    "renovacion_info": "https://buenosaires.gob.ar/tramites/renovacion-de-licencia-de-conducir",
+    "otorgamiento_info": "https://buenosaires.gob.ar/tramites/otorgamiento-de-licencia-de-conducir"
+  },
+  "sedes_audifonos": ["Sede Roca", "Punto de Atencion Ciudadana 4", "Sede Comunal 5", "Sede Comunal 11", "Sede Comunal 14", "ACA Libertador"],
+  "pista": { "direccion": "Av. Roca 5252 (predio de la Sede Roca)", "entrada": "Solo por Av. Roca, viniendo desde General Paz", "turno_minutos": 45 },
+  "escuelas_habilitadas": {
+    "consultado": "2026-11-27",
+    "auto": ["ACA - \"JUAN MANUEL FANGIO\"", "ALBERDI", "AVILA DRIVING", "BUENOS AIRES", "CAR TRAINING", "CITY", "CLASES DE MANEJO", "CONCIENCIA", "CONDUCTORES ARGENTINOS", "CREANDO CONCIENCIA", "DOBLE COMANDO", "DRIVERS IESVI", "DRIVERS SCHOOL FODECO", "GONZALEZ", "KARINA", "LEO CAR", "MANEJA2", "MORENO", "MOVING CARS AUTO", "NINA", "N&Z", "OSCAR", "PREMIUM SCHOOL", "RAUL", "RIVADAVIA", "RUTAS", "VILMA AZCURRA"],
+    "moto": ["IMPERIO MOTOS", "MOTO DESDE CERO", "MOTOESCUELA ZIGZAG", "MOVING CARS MOTO"]
+  },
+  "avisos": []
+}
