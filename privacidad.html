@@ -4,52 +4,100 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>LicBA: política de privacidad</title>
+<meta name="description" content="Política de privacidad de la app LicBA: Licencia de conducir.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%2316181D'/%3E%3Cpath d='M14 32a6 6 0 0 1 6-6h20l8 8h32a6 6 0 0 1 6 6v34a6 6 0 0 1-6 6H20a6 6 0 0 1-6-6z' fill='%23fff'/%3E%3Ccircle cx='79' cy='75' r='15' fill='%23E5484D'/%3E%3C/svg%3E">
 <style>
-:root{--texto:#16181D;--suave:#4A4F57;--fondo:#F6F6F4;--borde:#DCDDE0;--rojo:#C4282E}
-body{margin:0;background:var(--fondo);color:var(--texto);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
-main{max-width:720px;margin:0 auto;padding:32px 16px 48px}
-h1{font-size:28px;line-height:1.25;margin:0 0 6px}
-h2{font-size:20px;margin:32px 0 8px}
-p,li{margin:0 0 10px}
-ul{padding-left:22px}
-.sub{color:var(--suave);font-size:15px}
-.aviso{background:#fff;border:1px solid var(--borde);border-left:4px solid var(--rojo);border-radius:10px;padding:12px 16px;margin:20px 0}
-a{color:var(--texto)}a:hover{color:var(--rojo)}
+:root{--texto:#16181D;--suave:#4A4F57;--fondo:#F6F6F4;--tarjeta:#FFFFFF;--borde:#DCDDE0;--rojo:#C4282E;--aviso:#FFF4D6;--aviso-borde:#E0B23E;--oscuro:#16181D}
+@media (prefers-color-scheme: dark){:root{--texto:#ECEDEF;--suave:#B4B8BF;--fondo:#111215;--tarjeta:#1B1D22;--borde:#30333A;--rojo:#FF6B6F;--aviso:#2A2418;--aviso-borde:#8A6D24;--oscuro:#000000}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--fondo);color:var(--texto);font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+a:hover{color:var(--rojo)}
+.envase{max-width:760px;margin:0 auto;padding:0 16px}
+header{padding:20px 0;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.marca{display:flex;align-items:center;gap:12px;text-decoration:none}
+.marca b{font-size:22px;letter-spacing:-.5px}
+.marca span{display:block;font-size:13px;color:var(--suave);font-weight:500}
+.volver{font-size:15px;font-weight:600;text-decoration:none;padding:10px 0}
+.cabecera{background:var(--oscuro);color:#FFFFFF;background-image:repeating-linear-gradient(135deg,rgba(255,255,255,.05) 0 2px,transparent 2px 16px);border-radius:24px;padding:36px 28px}
+.cabecera h1{margin:0 0 8px;font-size:clamp(28px,5vw,38px);line-height:1.15;letter-spacing:-.8px}
+.cabecera p{margin:0;opacity:.85;font-size:15px}
+.aviso{margin:16px 0 0;background:var(--aviso);border:1px solid var(--aviso-borde);border-radius:18px;padding:16px 20px;font-size:16px}
+section{background:var(--tarjeta);border:1px solid var(--borde);border-radius:18px;padding:22px 24px;margin-top:14px}
+section h2{margin:0 0 8px;font-size:20px;line-height:1.3}
+section p{margin:0}
+footer{margin:40px 0 0;padding:24px 0 40px;border-top:1px solid var(--borde);color:var(--suave);font-size:15px;display:flex;flex-wrap:wrap;gap:8px 24px}
+footer a{font-weight:600;color:var(--texto)}
 </style>
 </head>
 <body>
+<div class="envase">
+<header>
+<a class="marca" href="./" aria-label="LicBA, inicio">
+<svg width="40" height="40" viewBox="0 0 100 100" aria-hidden="true"><rect width="100" height="100" rx="22" fill="#16181D"/><path d="M14 32a6 6 0 0 1 6-6h20l8 8h32a6 6 0 0 1 6 6v34a6 6 0 0 1-6 6H20a6 6 0 0 1-6-6z" fill="#FFFFFF"/><ellipse cx="38" cy="54" rx="4.5" ry="6" fill="#16181D"/><ellipse cx="60" cy="54" rx="4.5" ry="6" fill="#16181D"/><path d="M40 65 q9 8 18 0" fill="none" stroke="#16181D" stroke-width="4" stroke-linecap="round"/><circle cx="79" cy="75" r="15" fill="#E5484D" stroke="#16181D" stroke-width="4"/><path d="M72 75 l5 5 l9 -10" fill="none" stroke="#FFFFFF" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+<div><b>LicBA</b><span>Licencia de conducir · CABA</span></div>
+</a>
+<a class="volver" href="./">‹ Volver al inicio</a>
+</header>
+
 <main>
+<div class="cabecera">
 <h1>Política de privacidad de LicBA</h1>
-<p class="sub">App "LicBA: Licencia de conducir". Vigente desde el 27 de noviembre de 2026.</p>
+<p>App "LicBA: Licencia de conducir". Vigente desde el 27 de noviembre de 2026.</p>
+</div>
 
 <div class="aviso">LicBA es una app independiente. No pertenece al Gobierno de la Ciudad de Buenos Aires ni a ningún organismo público.</div>
 
+<section>
 <h2>¿Qué datos guarda la app?</h2>
 <p>LicBA no te pide cuenta, nombre, DNI, correo ni teléfono. Las respuestas que das la primera vez (fecha de nacimiento, si tenés licencia y cuándo vence, tus clases, si sos jubilado o pensionado, etc.), tu lista de papeles, tu turno y tus resultados del modo teórico se guardan <b>solo en tu teléfono</b>. No se mandan a ningún lado.</p>
+</section>
 
+<section>
 <h2>¿Qué pasa con las boletas que cargo?</h2>
 <p>Si cargás una boleta (en PDF, captura, foto o con la cámara), la app la lee <b>dentro de tu teléfono</b> para mostrarte el importe, el vencimiento y el nombre que figura. La boleta no se sube a internet. Si sacás una foto o elegís una imagen, la app la usa solo para leerla.</p>
+</section>
 
+<section>
 <h2>¿Qué baja la app de internet?</h2>
 <p>Cuando hay conexión, la app descarga un archivo con precios, plazos y enlaces actualizados (<a href="datos.json">datos.json</a>). Esa descarga no lleva ningún dato tuyo. Como en cualquier página de internet, el servidor que la entrega (GitHub) puede registrar datos técnicos de la conexión, como la dirección IP.</p>
+</section>
 
-<h2>Publicidad</h2>
+<section>
+<h2>¿Qué pasa con la publicidad?</h2>
 <p>LicBA es gratis y muestra publicidad de Google (AdMob). Para mostrar anuncios, el SDK de Google puede usar el identificador de publicidad de tu teléfono y datos técnicos del dispositivo, según la política de Google: <a href="https://policies.google.com/technologies/ads">policies.google.com/technologies/ads</a>. Tus respuestas, tus papeles y tus boletas nunca se comparten con la publicidad. Podés quitar la publicidad con un pago único dentro de la app; ese pago lo procesa Google Play.</p>
+</section>
 
-<h2>Avisos</h2>
+<section>
+<h2>¿Cómo funcionan los avisos?</h2>
 <p>Los recordatorios (vencimiento de tu licencia, el día antes del turno, papeles por vencer) se programan dentro del teléfono. Si no das permiso de notificaciones, la app funciona igual.</p>
+</section>
 
+<section>
 <h2>¿Cómo borro mis datos?</h2>
 <p>En la app: Ajustes › "Borrar mis datos". También se borran todos si desinstalás la app.</p>
+</section>
 
-<h2>Menores de edad</h2>
+<section>
+<h2>¿Y los menores de edad?</h2>
 <p>La app está pensada para personas que tramitan su licencia, que en la Ciudad se puede sacar desde los 16 años. No pide ni recopila datos personales de nadie.</p>
+</section>
 
-<h2>Cambios en esta política</h2>
+<section>
+<h2>¿Qué pasa si esta política cambia?</h2>
 <p>Si esta política cambia, se actualiza esta página y su fecha.</p>
+</section>
 
-<h2>Contacto</h2>
+<section>
+<h2>¿Cómo me contacto?</h2>
 <p>Por consultas sobre la privacidad, escribí al correo de contacto que figura en la ficha de LicBA en Google Play.</p>
+</section>
 </main>
+
+<footer>
+<a href="./">Inicio</a>
+<a href="datos.json">Datos actualizados que usa la app</a>
+</footer>
+</div>
 </body>
 </html>
