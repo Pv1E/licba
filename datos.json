@@ -20,6 +20,9 @@
     "charla_vale": 365,
     "curso_vale": 365,
     "antecedentes_vale": 30,
+    "antecedentes_descargar": 90,
+    "antecedentes_reclamo_error": 15,
+    "antecedentes_tramite_ciudad_emision_max": 10,
     "recibo_jubilacion_vale": 90,
     "certificado_medico_vale": 90,
     "certificado_psicologico_vale": 60,
@@ -44,7 +47,15 @@
     "manual_practico_auto": "https://static.buenosaires.gob.ar/sites/default/files/2026-03/MANUALde%20Conducci%C3%B3n%20Pr%C3%A1ctica%20Auto%202023.pdf",
     "pista_turnos": "https://buenosaires.gob.ar/infraestructura/movilidad/saca-tu-turno-para-auto",
     "renovacion_info": "https://buenosaires.gob.ar/tramites/renovacion-de-licencia-de-conducir",
-    "otorgamiento_info": "https://buenosaires.gob.ar/tramites/otorgamiento-de-licencia-de-conducir"
+    "otorgamiento_info": "https://buenosaires.gob.ar/tramites/otorgamiento-de-licencia-de-conducir",
+    "antecedentes_reclamos": "https://www.dnrec.jus.gov.ar/GestionUsu/NuevaGestion.aspx",
+    "antecedentes_extranjeros": "https://www.argentina.gob.ar/solicitar-certificado-de-antecedentes-penales-con-documento-extranjero",
+    "antecedentes_tramite_ciudad": "https://buenosaires.gob.ar/tramites/antecedentes-penales",
+    "interjurisdiccional_info": "https://buenosaires.gob.ar/tramites/licencia-de-conducir-interjurisdiccional"
+  },
+  "contactos": {
+    "reincidencia_telefono": { "valor": "0800-666-0055", "texto": "Reincidencia: consultas y reclamos (llamada gratis)", "fuente": "argentina.gob.ar (Reincidencia)", "consultado": "2026-11-30" },
+    "reincidencia_mail_certificado": { "valor": "no-responder@dnrec.jus.gov.ar", "texto": "Unica direccion valida de la que llega el certificado por mail", "fuente": "Listado por fuera del Manual de Procedimientos", "consultado": "2026-11-30" }
   },
   "sedes_audifonos": ["Sede Roca", "Punto de Atencion Ciudadana 4", "Sede Comunal 5", "Sede Comunal 11", "Sede Comunal 14", "ACA Libertador"],
   "pista": { "direccion": "Av. Roca 5252 (predio de la Sede Roca)", "entrada": "Solo por Av. Roca, viniendo desde General Paz", "turno_minutos": 45 },
