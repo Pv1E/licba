@@ -1,16 +1,57 @@
 {
-  "version": 2,
+  "version": 3,
   "actualizado": "2026-11-30",
   "nota": "Datos que la app LicBA lee de internet para no tener que sacar una version nueva cuando cambian. Cada dato lleva su fuente y la fecha en que se consulto.",
   "precios": {
-    "bui": { "valor": 42230, "texto": "Boleta del tramite (BUI): sacar, renovar o sumar clases", "fuente": "buenosaires.gob.ar", "consultado": "2026-11-25" },
-    "cenat": { "valor": 10150, "texto": "Certificado de antecedentes de transito (CENAT)", "fuente": "buenosaires.gob.ar", "consultado": "2026-11-25" },
-    "duplicado": { "valor": 23460, "texto": "Duplicado (robo, perdida o cambio de domicilio)", "fuente": "buenosaires.gob.ar", "consultado": "2026-11-25" },
-    "antecedentes_5_dias": { "valor": 1000, "texto": "Certificado de antecedentes penales: entrega en 5 dias", "fuente": "argentina.gob.ar (Reincidencia)", "consultado": "2026-11-26" },
-    "antecedentes_24_horas": { "valor": 2400, "texto": "Certificado de antecedentes penales: entrega en 24 horas", "fuente": "argentina.gob.ar (Reincidencia)", "consultado": "2026-11-26" },
-    "antecedentes_6_horas": { "valor": 4800, "texto": "Certificado de antecedentes penales: entrega en 6 horas", "fuente": "argentina.gob.ar (Reincidencia)", "consultado": "2026-11-26" },
-    "antecedentes_1_hora": { "valor": 8500, "texto": "Certificado de antecedentes penales: entrega en 1 hora", "nota": "Figura en la pagina oficial, pero puede no aparecer al hacer el tramite", "fuente": "argentina.gob.ar (Reincidencia)", "consultado": "2026-11-26" },
-    "pista_turno_auto": { "valor": 1770, "texto": "Turno de 45 minutos en la pista de aprendizaje (auto particular)", "fuente": "buenosaires.gob.ar (Saca tu turno para auto)", "consultado": "2026-11-27" }
+    "bui": {
+      "valor": 42230,
+      "texto": "Boleta del tramite (BUI): sacar, renovar o sumar clases",
+      "fuente": "buenosaires.gob.ar",
+      "consultado": "2026-11-25"
+    },
+    "cenat": {
+      "valor": 10150,
+      "texto": "Certificado de antecedentes de transito (CENAT)",
+      "fuente": "buenosaires.gob.ar",
+      "consultado": "2026-11-25"
+    },
+    "duplicado": {
+      "valor": 23460,
+      "texto": "Duplicado (robo, perdida o cambio de domicilio)",
+      "fuente": "buenosaires.gob.ar",
+      "consultado": "2026-11-25"
+    },
+    "antecedentes_5_dias": {
+      "valor": 1000,
+      "texto": "Certificado de antecedentes penales: entrega en 5 dias",
+      "fuente": "argentina.gob.ar (Reincidencia)",
+      "consultado": "2026-11-26"
+    },
+    "antecedentes_24_horas": {
+      "valor": 2400,
+      "texto": "Certificado de antecedentes penales: entrega en 24 horas",
+      "fuente": "argentina.gob.ar (Reincidencia)",
+      "consultado": "2026-11-26"
+    },
+    "antecedentes_6_horas": {
+      "valor": 4800,
+      "texto": "Certificado de antecedentes penales: entrega en 6 horas",
+      "fuente": "argentina.gob.ar (Reincidencia)",
+      "consultado": "2026-11-26"
+    },
+    "antecedentes_1_hora": {
+      "valor": 8500,
+      "texto": "Certificado de antecedentes penales: entrega en 1 hora",
+      "nota": "Figura en la pagina oficial, pero puede no aparecer al hacer el tramite",
+      "fuente": "argentina.gob.ar (Reincidencia)",
+      "consultado": "2026-11-26"
+    },
+    "pista_turno_auto": {
+      "valor": 1770,
+      "texto": "Turno de 45 minutos en la pista de aprendizaje (auto particular)",
+      "fuente": "buenosaires.gob.ar (Saca tu turno para auto)",
+      "consultado": "2026-11-27"
+    }
   },
   "plazos_dias": {
     "bui_pagar_horas": 48,
@@ -32,7 +73,13 @@
     "tolerancia_turno_minutos": 30,
     "pista_cancelar_horas": 72
   },
-  "teorico": { "preguntas": 40, "aprobar": 34, "minutos": 45, "intentos": 3, "dias_habiles_entre_intentos": 5 },
+  "teorico": {
+    "preguntas": 40,
+    "aprobar": 34,
+    "minutos": 45,
+    "intentos": 3,
+    "dias_habiles_entre_intentos": 5
+  },
   "enlaces": {
     "renovacion_iniciar": "https://tramitesdigitales.buenosaires.gob.ar/formulario/formularioTemplate/renovacionlicenciadeconducir",
     "otorgamiento_iniciar": "https://tramitesdigitales.buenosaires.gob.ar/formulario/formularioTemplate/otorgamientolicenciadeconducir",
@@ -54,15 +101,370 @@
     "interjurisdiccional_info": "https://buenosaires.gob.ar/tramites/licencia-de-conducir-interjurisdiccional"
   },
   "contactos": {
-    "reincidencia_telefono": { "valor": "0800-666-0055", "texto": "Reincidencia: consultas y reclamos (llamada gratis)", "fuente": "argentina.gob.ar (Reincidencia)", "consultado": "2026-11-30" },
-    "reincidencia_mail_certificado": { "valor": "no-responder@dnrec.jus.gov.ar", "texto": "Unica direccion valida de la que llega el certificado por mail", "fuente": "Listado por fuera del Manual de Procedimientos", "consultado": "2026-11-30" }
+    "reincidencia_telefono": {
+      "valor": "0800-666-0055",
+      "texto": "Reincidencia: consultas y reclamos (llamada gratis)",
+      "fuente": "argentina.gob.ar (Reincidencia)",
+      "consultado": "2026-11-30"
+    },
+    "reincidencia_mail_certificado": {
+      "valor": "no-responder@dnrec.jus.gov.ar",
+      "texto": "Unica direccion valida de la que llega el certificado por mail",
+      "fuente": "Listado por fuera del Manual de Procedimientos",
+      "consultado": "2026-11-30"
+    }
   },
-  "sedes_audifonos": ["Sede Roca", "Punto de Atencion Ciudadana 4", "Sede Comunal 5", "Sede Comunal 11", "Sede Comunal 14", "ACA Libertador"],
-  "pista": { "direccion": "Av. Roca 5252 (predio de la Sede Roca)", "entrada": "Solo por Av. Roca, viniendo desde General Paz", "turno_minutos": 45 },
+  "sedes_audifonos": [
+    "Sede Roca",
+    "Punto de Atencion Ciudadana 4",
+    "Sede Comunal 5",
+    "Sede Comunal 11",
+    "Sede Comunal 14",
+    "ACA Libertador"
+  ],
+  "pista": {
+    "direccion": "Av. Roca 5252 (predio de la Sede Roca)",
+    "entrada": "Solo por Av. Roca, viniendo desde General Paz",
+    "turno_minutos": 45
+  },
   "escuelas_habilitadas": {
     "consultado": "2026-11-27",
-    "auto": ["ACA - \"JUAN MANUEL FANGIO\"", "ALBERDI", "AVILA DRIVING", "BUENOS AIRES", "CAR TRAINING", "CITY", "CLASES DE MANEJO", "CONCIENCIA", "CONDUCTORES ARGENTINOS", "CREANDO CONCIENCIA", "DOBLE COMANDO", "DRIVERS IESVI", "DRIVERS SCHOOL FODECO", "GONZALEZ", "KARINA", "LEO CAR", "MANEJA2", "MORENO", "MOVING CARS AUTO", "NINA", "N&Z", "OSCAR", "PREMIUM SCHOOL", "RAUL", "RIVADAVIA", "RUTAS", "VILMA AZCURRA"],
-    "moto": ["IMPERIO MOTOS", "MOTO DESDE CERO", "MOTOESCUELA ZIGZAG", "MOVING CARS MOTO"]
+    "auto": [
+      "ACA - \"JUAN MANUEL FANGIO\"",
+      "ALBERDI",
+      "AVILA DRIVING",
+      "BUENOS AIRES",
+      "CAR TRAINING",
+      "CITY",
+      "CLASES DE MANEJO",
+      "CONCIENCIA",
+      "CONDUCTORES ARGENTINOS",
+      "CREANDO CONCIENCIA",
+      "DOBLE COMANDO",
+      "DRIVERS IESVI",
+      "DRIVERS SCHOOL FODECO",
+      "GONZALEZ",
+      "KARINA",
+      "LEO CAR",
+      "MANEJA2",
+      "MORENO",
+      "MOVING CARS AUTO",
+      "NINA",
+      "N&Z",
+      "OSCAR",
+      "PREMIUM SCHOOL",
+      "RAUL",
+      "RIVADAVIA",
+      "RUTAS",
+      "VILMA AZCURRA"
+    ],
+    "moto": [
+      "IMPERIO MOTOS",
+      "MOTO DESDE CERO",
+      "MOTOESCUELA ZIGZAG",
+      "MOVING CARS MOTO"
+    ],
+    "sedes": {
+      "ACA - \"JUAN MANUEL FANGIO\"": [
+        {
+          "direccion": "Av. Casares 3997",
+          "lat": -34.569543,
+          "lon": -58.409108
+        }
+      ],
+      "ALBERDI": [
+        {
+          "direccion": "Juan Bautista Alberdi 5775",
+          "lat": -34.650991,
+          "lon": -58.501968
+        }
+      ],
+      "AVILA DRIVING": [
+        {
+          "direccion": "Nicasio Oroño 2308",
+          "lat": -34.599933,
+          "lon": -58.460346
+        }
+      ],
+      "BUENOS AIRES": [
+        {
+          "direccion": "Av. La Plata 410",
+          "lat": -34.619607,
+          "lon": -58.428177
+        },
+        {
+          "direccion": "Arévalo 1702",
+          "lat": -34.58082,
+          "lon": -58.440354
+        },
+        {
+          "direccion": "Av. Gaona 2079",
+          "lat": -34.612746,
+          "lon": -58.45685
+        }
+      ],
+      "CAR TRAINING": [
+        {
+          "direccion": "Martiniano Chilavert 6581",
+          "lat": -34.687167,
+          "lon": -58.477056
+        }
+      ],
+      "CITY": [
+        {
+          "direccion": "Presidente José Evaristo Uriburu 1672",
+          "lat": -34.589656,
+          "lon": -58.395333
+        }
+      ],
+      "CLASES DE MANEJO": [
+        {
+          "direccion": "Lambaré 1027",
+          "lat": -34.60187,
+          "lon": -58.430063
+        }
+      ],
+      "CONCIENCIA": [
+        {
+          "direccion": "Av. de los Incas 4768",
+          "lat": -34.583778,
+          "lon": -58.477516
+        }
+      ],
+      "CONDUCTORES ARGENTINOS": [
+        {
+          "direccion": "Av. Francisco Bilbao 2341",
+          "lat": -34.634156,
+          "lon": -58.459239
+        }
+      ],
+      "CREANDO CONCIENCIA": [
+        {
+          "direccion": "San Nicolás 1490",
+          "lat": -34.618838,
+          "lon": -58.488537
+        }
+      ],
+      "DOBLE COMANDO": [
+        {
+          "direccion": "Miller 2283",
+          "lat": -34.573226,
+          "lon": -58.479537
+        }
+      ],
+      "DRIVERS IESVI": [
+        {
+          "direccion": "Av. Cabildo 3371",
+          "lat": -34.551397,
+          "lon": -58.466027
+        },
+        {
+          "direccion": "Av. Crámer 2196",
+          "lat": -34.56399,
+          "lon": -58.462102
+        },
+        {
+          "direccion": "Av. Federico Lacroze 3541",
+          "lat": -34.580921,
+          "lon": -58.451333
+        },
+        {
+          "direccion": "Güemes 3630",
+          "lat": -34.588603,
+          "lon": -58.413966
+        }
+      ],
+      "DRIVERS SCHOOL FODECO": [
+        {
+          "direccion": "Av. Francisco Beiró 4670",
+          "lat": -34.608714,
+          "lon": -58.516304
+        },
+        {
+          "direccion": "Malabia 267",
+          "lat": -34.600183,
+          "lon": -58.441157
+        },
+        {
+          "direccion": "Av. Honorio Pueyrredón 311",
+          "lat": -34.615742,
+          "lon": -58.44037
+        },
+        {
+          "direccion": "Av. Emilio Castro 6638",
+          "lat": -34.651216,
+          "lon": -58.513666
+        },
+        {
+          "direccion": "Av. San Martín 7101",
+          "lat": -34.590733,
+          "lon": -58.513895
+        },
+        {
+          "direccion": "Av. Suárez 1522",
+          "lat": -34.638496,
+          "lon": -58.372763
+        },
+        {
+          "direccion": "Av. Pedro Goyena 160",
+          "lat": -34.625448,
+          "lon": -58.429462
+        }
+      ],
+      "GONZALEZ": [
+        {
+          "direccion": "Av. Ángel Gallardo 277",
+          "lat": -34.604018,
+          "lon": -58.436281
+        }
+      ],
+      "KARINA": [
+        {
+          "direccion": "Emilio Mitre 480",
+          "lat": -34.627844,
+          "lon": -58.443125
+        }
+      ],
+      "LEO CAR": [
+        {
+          "direccion": "Av. Cabildo 4744",
+          "lat": -34.541185,
+          "lon": -58.474214
+        }
+      ],
+      "MANEJA2": [
+        {
+          "direccion": "Marcelo T. de Alvear 1354",
+          "lat": -34.597054,
+          "lon": -58.386403
+        }
+      ],
+      "MORENO": [
+        {
+          "direccion": "Av. Díaz Vélez 5019",
+          "lat": -34.608712,
+          "lon": -58.437615
+        }
+      ],
+      "MOVING CARS AUTO": [
+        {
+          "direccion": "Av. Monroe 5473",
+          "lat": -34.576692,
+          "lon": -58.490598
+        }
+      ],
+      "NINA": [
+        {
+          "direccion": "Av. Caseros 3684",
+          "lat": -34.639103,
+          "lon": -58.416693
+        },
+        {
+          "direccion": "Av. San Juan 3326",
+          "lat": -34.625098,
+          "lon": -58.412477
+        }
+      ],
+      "N&Z": [
+        {
+          "direccion": "Pedernera 268",
+          "lat": -34.632296,
+          "lon": -58.462794
+        }
+      ],
+      "OSCAR": [
+        {
+          "direccion": "Av. Cabildo 3301",
+          "lat": -34.551827,
+          "lon": -58.465681
+        },
+        {
+          "direccion": "Av. Pueyrredón 1949",
+          "lat": -34.588868,
+          "lon": -58.399305
+        },
+        {
+          "direccion": "Av. Díaz Vélez 4906",
+          "lat": -34.608861,
+          "lon": -58.436245
+        }
+      ],
+      "PREMIUM SCHOOL": [
+        {
+          "direccion": "Juana Azurduy 2362",
+          "lat": -34.550327,
+          "lon": -58.466542
+        },
+        {
+          "direccion": "Aráoz 2361",
+          "lat": -34.587153,
+          "lon": -58.417156
+        }
+      ],
+      "RAUL": [
+        {
+          "direccion": "Uspallata 3300",
+          "lat": -34.640477,
+          "lon": -58.408796
+        }
+      ],
+      "RIVADAVIA": [
+        {
+          "direccion": "Hortiguera 9",
+          "lat": -34.623253,
+          "lon": -58.447215
+        }
+      ],
+      "RUTAS": [
+        {
+          "direccion": "Juana Azurduy 2435",
+          "lat": -34.551031,
+          "lon": -58.467125
+        },
+        {
+          "direccion": "Av. Francisco Beiró 4849",
+          "lat": -34.610185,
+          "lon": -58.518954
+        }
+      ],
+      "VILMA AZCURRA": [
+        {
+          "direccion": "Manuela Pedraza 1701",
+          "lat": -34.547954,
+          "lon": -58.45987
+        }
+      ],
+      "IMPERIO MOTOS": [
+        {
+          "direccion": "Agüero 2250",
+          "lat": -34.586812,
+          "lon": -58.400706
+        }
+      ],
+      "MOTO DESDE CERO": [
+        {
+          "direccion": "Cachimayo 52",
+          "lat": -34.621746,
+          "lon": -58.442481
+        }
+      ],
+      "MOTOESCUELA ZIGZAG": [
+        {
+          "direccion": "Elpidio González 4582",
+          "lat": -34.621258,
+          "lon": -58.500561
+        }
+      ],
+      "MOVING CARS MOTO": [
+        {
+          "direccion": "Av. Monroe 5473",
+          "lat": -34.576692,
+          "lon": -58.490598
+        }
+      ]
+    },
+    "sedes_consultado": "2026-11-30",
+    "sedes_fuente": "Hoja oficial de cada escuela (buenosaires.gob.ar); ubicacion con el normalizador de direcciones de la Ciudad (USIG)"
   },
   "avisos": []
 }
