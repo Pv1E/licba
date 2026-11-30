@@ -1,15 +1,15 @@
 {
-  "version": 1,
-  "actualizado": "2026-11-27",
+  "version": 2,
+  "actualizado": "2026-11-30",
   "nota": "Datos que la app LicBA lee de internet para no tener que sacar una version nueva cuando cambian. Cada dato lleva su fuente y la fecha en que se consulto.",
   "precios": {
     "bui": { "valor": 42230, "texto": "Boleta del tramite (BUI): sacar, renovar o sumar clases", "fuente": "buenosaires.gob.ar", "consultado": "2026-11-25" },
     "cenat": { "valor": 10150, "texto": "Certificado de antecedentes de transito (CENAT)", "fuente": "buenosaires.gob.ar", "consultado": "2026-11-25" },
     "duplicado": { "valor": 23460, "texto": "Duplicado (robo, perdida o cambio de domicilio)", "fuente": "buenosaires.gob.ar", "consultado": "2026-11-25" },
-    "antecedentes_5_dias": { "valor": 1000, "fuente": "argentina.gob.ar (Reincidencia)", "consultado": "2026-11-26" },
-    "antecedentes_24_horas": { "valor": 2400, "fuente": "argentina.gob.ar (Reincidencia)", "consultado": "2026-11-26" },
-    "antecedentes_6_horas": { "valor": 4800, "fuente": "argentina.gob.ar (Reincidencia)", "consultado": "2026-11-26" },
-    "antecedentes_1_hora": { "valor": 8500, "nota": "Figura en la pagina oficial, pero puede no aparecer al hacer el tramite", "fuente": "argentina.gob.ar (Reincidencia)", "consultado": "2026-11-26" },
+    "antecedentes_5_dias": { "valor": 1000, "texto": "Certificado de antecedentes penales: entrega en 5 dias", "fuente": "argentina.gob.ar (Reincidencia)", "consultado": "2026-11-26" },
+    "antecedentes_24_horas": { "valor": 2400, "texto": "Certificado de antecedentes penales: entrega en 24 horas", "fuente": "argentina.gob.ar (Reincidencia)", "consultado": "2026-11-26" },
+    "antecedentes_6_horas": { "valor": 4800, "texto": "Certificado de antecedentes penales: entrega en 6 horas", "fuente": "argentina.gob.ar (Reincidencia)", "consultado": "2026-11-26" },
+    "antecedentes_1_hora": { "valor": 8500, "texto": "Certificado de antecedentes penales: entrega en 1 hora", "nota": "Figura en la pagina oficial, pero puede no aparecer al hacer el tramite", "fuente": "argentina.gob.ar (Reincidencia)", "consultado": "2026-11-26" },
     "pista_turno_auto": { "valor": 1770, "texto": "Turno de 45 minutos en la pista de aprendizaje (auto particular)", "fuente": "buenosaires.gob.ar (Saca tu turno para auto)", "consultado": "2026-11-27" }
   },
   "plazos_dias": {
