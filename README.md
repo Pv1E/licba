@@ -1,6 +1,6 @@
-# LicBA
+# LicYA
 
-Página de la app "LicBA: Licencia de conducir" (CABA), publicada con GitHub Pages.
+Página de la app "LicYA: Todo sobre tu licencia" (CABA), publicada con GitHub Pages.
 
 - `datos.json`: precios, plazos y enlaces que la app baja de internet para actualizarse sin sacar una versión nueva. Cada dato lleva su fuente y la fecha en que se consultó.
 - `privacidad.html`: política de privacidad de la app.

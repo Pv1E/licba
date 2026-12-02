@@ -1,7 +1,7 @@
 {
   "version": 3,
   "actualizado": "2026-11-30",
-  "nota": "Datos que la app LicBA lee de internet para no tener que sacar una version nueva cuando cambian. Cada dato lleva su fuente y la fecha en que se consulto.",
+  "nota": "Datos que la app LicYA lee de internet para no tener que sacar una version nueva cuando cambian. Cada dato lleva su fuente y la fecha en que se consulto.",
   "precios": {
     "bui": {
       "valor": 42230,
