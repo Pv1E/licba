@@ -1,6 +1,6 @@
 {
-  "version": 3,
-  "actualizado": "2026-11-30",
+  "version": 4,
+  "actualizado": "2026-12-02",
   "nota": "Datos que la app LicYA lee de internet para no tener que sacar una version nueva cuando cambian. Cada dato lleva su fuente y la fecha en que se consulto.",
   "precios": {
     "bui": {
@@ -72,6 +72,13 @@
     "tramite_terminar": 180,
     "tolerancia_turno_minutos": 30,
     "pista_cancelar_horas": 72
+  },
+  "duraciones_minutos": {
+    "charla": 50
+  },
+  "avisos_dias": {
+    "infracciones_antes_turno": 3,
+    "papel_por_vencer": 60
   },
   "teorico": {
     "preguntas": 40,
@@ -465,6 +472,130 @@
     },
     "sedes_consultado": "2026-11-30",
     "sedes_fuente": "Hoja oficial de cada escuela (buenosaires.gob.ar); ubicacion con el normalizador de direcciones de la Ciudad (USIG)"
+  },
+  "clases": {
+    "B1": { "nombre": "auto" }
+  },
+  "tramites": {
+    "renovacion": {
+      "nombre": "Renovación",
+      "cuando": "Podés renovarla cuando quieras: no hace falta esperar a que venza.",
+      "teorico": "Para renovar no lo rendís, pero podés repasar",
+      "fuente": "renovacion_info",
+      "pasos": [
+        {
+          "id": "infracciones_cenat",
+          "texto": "Revisá que no tengas infracciones y pagá el CENAT.",
+          "papeles": ["infracciones", "cenat"]
+        },
+        {
+          "id": "charla",
+          "texto": "Hacé la charla de renovación online ({duraciones_minutos.charla} minutos).",
+          "titulo_proximo": "Hacé la charla de renovación online",
+          "detalle_proximo": "Dura {duraciones_minutos.charla} minutos y vale {anios:plazos_dias.charla_vale}. Hacela antes de sacar turno.",
+          "boton_proximo": "Cómo hacerla",
+          "guia": "charla",
+          "papeles": ["charla"]
+        },
+        {
+          "id": "turno",
+          "texto": "Iniciá el trámite con miBA y sacá turno.",
+          "titulo_proximo": "Iniciá el trámite con miBA y sacá turno",
+          "boton_proximo": "Iniciar el trámite",
+          "enlace": "renovacion_iniciar",
+          "papeles": []
+        },
+        {
+          "id": "sede",
+          "texto": "Andá a la sede que elegiste con tu lista completa.",
+          "papeles": []
+        }
+      ]
+    }
+  },
+  "exenciones": {
+    "jubilado": {
+      "texto": "sin pago, sos jubilado"
+    }
+  },
+  "papeles": [
+    {
+      "id": "recibo_jubilacion",
+      "titulo": "Recibo de jubilación en papel",
+      "detalle": "Sirve el ticket del banco (cajero o caja) o el de Mi ANSES impreso. De hasta {plazos_dias.recibo_jubilacion_vale} días.",
+      "tramites": ["renovacion"],
+      "para": ["jubilado"],
+      "importante": true,
+      "vale": "recibo_jubilacion_vale",
+      "ver_como_es": "papel_jubilacion"
+    },
+    {
+      "id": "anteojos",
+      "titulo": "Anteojos o audífonos",
+      "detalle": "Si los usás, llevalos al psicofísico",
+      "tramites": ["renovacion"]
+    },
+    {
+      "id": "dni",
+      "titulo": "DNI vigente con domicilio en CABA",
+      "detalle": "Sirve el DNI digital en la app Mi Argentina",
+      "tramites": ["renovacion"]
+    },
+    {
+      "id": "cenat",
+      "titulo": "CENAT pago",
+      "tramites": ["renovacion"],
+      "vale": "cenat_paga_vale",
+      "ver_como_es": "papel_cenat",
+      "cargar_boleta": true
+    },
+    {
+      "id": "charla",
+      "titulo": "Charla de renovación hecha",
+      "detalle": "Vale {anios:plazos_dias.charla_vale}",
+      "tramites": ["renovacion"],
+      "vale": "charla_vale"
+    },
+    {
+      "id": "infracciones",
+      "titulo": "Sin infracciones pendientes",
+      "detalle": "Volvé a revisar {avisos_dias.infracciones_antes_turno} días antes del turno",
+      "tramites": ["renovacion"]
+    }
+  ],
+  "avisos_lista": [
+    {
+      "para": "jubilado",
+      "texto": "el recibo de jubilación tiene que ser el original en papel (sirve el ticket del cajero automático). Así lo pide la web oficial."
+    }
+  ],
+  "glosario": {
+    "nota": "Definiciones simples hechas a partir de buenosaires.gob.ar, argentina.gob.ar y los manuales oficiales. Para el detalle, cada tema de Información útil dice su fuente.",
+    "palabras": [
+      { "id": "ampliacion", "palabra": "Ampliación", "definicion": "Sumar una clase nueva a la licencia que ya tenés (por ejemplo, la moto)." },
+      { "id": "apostilla", "palabra": "Apostilla", "definicion": "Sello internacional que hace válido un documento de otro país. Lo pide el canje de una licencia extranjera." },
+      { "id": "bui", "palabra": "BUI (Boleta Única Inteligente)", "definicion": "La boleta del trámite de la licencia en la Ciudad. Cuesta {precio:precios.bui.valor} y se paga dentro de las {plazos_dias.bui_pagar_horas} h de sacar el turno. Los exentos no la pagan.", "ver": "papel_bui", "ver_texto": "Ver cómo es la boleta" },
+      { "id": "cambio_jurisdiccion", "palabra": "Cambio de jurisdicción", "definicion": "Pasar a CABA una licencia de otra provincia o de otro municipio." },
+      { "id": "cbu_cvu", "palabra": "CBU y CVU", "definicion": "El número de tu cuenta: CBU si es de un banco, CVU si es de una billetera virtual. Se usa para pagar y transferir." },
+      { "id": "cenat", "palabra": "CENAT", "definicion": "Certificado Nacional de Antecedentes de Tránsito: muestra si tenés multas o inhabilitaciones en el país. Tiene su propia boleta ({precio:precios.cenat.valor}) y la pagan todos." },
+      { "id": "certificado_legalidad", "palabra": "Certificado de legalidad", "definicion": "Constancia que da quien te otorgó la licencia y dice que es válida. Se pide si tu licencia no tiene el formato de Licencia Nacional." },
+      { "id": "cud", "palabra": "CUD", "definicion": "Certificado Único de Discapacidad. Si lo tenés vigente, no pagás la BUI." },
+      { "id": "debin", "palabra": "DEBIN", "definicion": "Débito inmediato: pedís el pago desde la página de la boleta y lo aceptás en la app de tu banco." },
+      { "id": "doble_comando", "palabra": "Doble comando", "definicion": "Auto con pedales también del lado del acompañante, para que el instructor o el examinador pueda frenar." },
+      { "id": "exento", "palabra": "Exento", "definicion": "Persona que no paga la BUI: jubilados y pensionados, personas con CUD, veteranos de Malvinas y personas sin recursos. Tienen que llevar el papel que lo prueba." },
+      { "id": "isla_digital", "palabra": "Isla digital", "definicion": "Lugar de las sedes comunales (y otros puntos de cada comuna) con computadoras e internet, donde el personal te asesora para hacer trámites y sacar turnos. La lista con direcciones y horarios está en buenosaires.gob.ar." },
+      { "id": "libre_deuda", "palabra": "Libre deuda", "definicion": "Constancia de que no tenés multas de la Ciudad sin pagar." },
+      { "id": "interjurisdiccional", "palabra": "Licencia interjurisdiccional", "definicion": "Licencia profesional para trabajar llevando pasajeros o carga entre provincias. Es otro trámite: se inicia con miBA y el práctico se rinde en la Sede Roca. Si ya la tenés, al renovarla en la Ciudad sigue siendo interjurisdiccional; para renovarla piden un curso de actualización de tu clase." },
+      { "id": "urbana", "palabra": "Licencia urbana", "definicion": "Las licencias profesionales (C, D y E) que da la Ciudad desde mediados de 2025: sirven solo para manejar dentro de la Ciudad. Se reconocen porque atrás, en observaciones, dice \"URBANA\". Si la tuya no lo dice, es del sistema anterior y al renovarla en la Ciudad sale urbana." },
+      { "id": "miba", "palabra": "miBA", "definicion": "Tu cuenta de la Ciudad de Buenos Aires para hacer trámites por internet. Con ella sacás el turno." },
+      { "id": "mi_argentina", "palabra": "Mi Argentina", "definicion": "App y cuenta del Gobierno nacional. Ahí tenés el DNI digital." },
+      { "id": "mi_anses", "palabra": "Mi ANSES", "definicion": "App y web de ANSES. Ahí sacás el recibo de jubilación." },
+      { "id": "otorgamiento", "palabra": "Otorgamiento", "definicion": "Sacar la licencia por primera vez, o de nuevo si la tuya venció hace más de 1 año." },
+      { "id": "principiante", "palabra": "Principiante", "definicion": "Los primeros 6 meses con la licencia. Tenés límites; por ejemplo, no podés ir por vías de más de 70 km/h." },
+      { "id": "psicofisico", "palabra": "Psicofísico", "definicion": "El examen médico del trámite: vista, oído y salud en general." },
+      { "id": "sinalic", "palabra": "SINALIC", "definicion": "El sistema nacional donde figuran las licencias del país." },
+      { "id": "vep", "palabra": "VEP", "definicion": "Volante electrónico de pago de ARCA. Se paga por homebanking o billeteras." }
+    ]
   },
   "avisos": []
 }
